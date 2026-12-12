@@ -6,10 +6,6 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=alciviny&label=Profile%20views&color=6366f1&style=flat)
 
-### Projects
-
-<a href="https://github.com/alciviny/Alciviny-Capital"><img src="./assets/alcivinycapital.svg" alt="AlcivinyCapital — quantitative market analysis and dashboards" width="410"></a>
-<a href="https://github.com/alciviny/rag_autoevolutiva"><img src="./assets/alanallm.svg" alt="AlanaLLM — multi-agent AI orchestration" width="410"></a>
 
 ### Contributions
 
